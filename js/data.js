@@ -27,8 +27,11 @@ window.DEFAULT_PORTFOLIO_DATA = {
     phone: "+91 9159217050",
     linkedin: "https://www.linkedin.com/in/abisheksurya",
     linkedinLabel: "linkedin.com/in/abisheksurya",
+<<<<<<< HEAD
     github: "https://github.com/abishek1234-surya?tab=repositories",
     githubLabel: "github.com/abishek1234-surya",
+=======
+>>>>>>> 45b66d36e608eb739fb24baa0783d0e3b5a73b45
     careerObjective:
       "A motivated MCA student with a good understanding of Python, Java, Web Development, Android Programming, MySQL and SQLite. Looking for a job opportunity in software development or IT domain to utilize the technical knowledge and problem-solving abilities gained from the projects carried out and continually acquire new technologies."
   },
