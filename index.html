@@ -1,0 +1,173 @@
+<!DOCTYPE html>
+<html lang="en" data-theme="light">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <title>Abishek S — Portfolio &amp; Resume</title>
+  <meta
+    name="description"
+    content="Portfolio and resume of Abishek S, MCA student at Bharathiar University working with Python, Java, Android, HTML, CSS, MySQL, and SQLite."
+  />
+  <meta name="theme-color" content="#f8f6f2" />
+  <link rel="preconnect" href="https://fonts.googleapis.com" />
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin />
+  <link
+    href="https://fonts.googleapis.com/css2?family=DM+Sans:ital,wght@0,400;0,500;0,600;0,700;1,400&family=IBM+Plex+Mono:wght@400;500&family=Newsreader:ital,opsz,wght@0,6..72,400;0,6..72,500;0,6..72,600;1,6..72,400&display=swap"
+    rel="stylesheet"
+  />
+  <link rel="icon" type="image/svg+xml" href="data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 64 64'%3E%3Crect width='64' height='64' rx='12' fill='%23f8f6f2'/%3E%3Ctext x='32' y='42' font-family='Georgia,serif' font-size='28' font-weight='600' text-anchor='middle' fill='%23191918'%3EA.%3C/text%3E%3C/svg%3E" />
+  <link rel="stylesheet" href="css/styles.css" />
+</head>
+<body>
+  <a href="#main-content" class="skip-link">Skip to content</a>
+
+  <header class="site-header" id="site-header">
+    <div class="container header-inner">
+      <a href="#top" class="brand" id="brand-link">Abishek S</a>
+
+      <nav class="main-nav" aria-label="Primary">
+        <a href="#projects" class="nav-link" data-section="projects">Projects</a>
+        <a href="#about" class="nav-link" data-section="about">About</a>
+        <a href="#skills" class="nav-link" data-section="skills">Skills</a>
+        <a href="#education" class="nav-link" data-section="education">Education</a>
+        <a href="#contact" class="nav-link" data-section="contact">Contact</a>
+      </nav>
+
+      <div class="header-actions">
+        <button type="button" class="text-action" id="btn-resume-top">Resume</button>
+        <button
+          type="button"
+          class="icon-btn"
+          id="btn-theme"
+          title="Switch light or dark theme"
+          aria-label="Switch color theme"
+        >
+          <span class="icon-svg" id="theme-icon" data-icon="moon"></span>
+        </button>
+        <button
+          type="button"
+          class="icon-btn mobile-menu-btn"
+          id="btn-mobile-menu"
+          aria-label="Open menu"
+          aria-expanded="false"
+          aria-controls="mobile-nav"
+        >
+          <span class="icon-svg" id="mobile-menu-icon" data-icon="menu"></span>
+        </button>
+      </div>
+    </div>
+
+    <div class="mobile-nav" id="mobile-nav" hidden>
+      <a href="#projects" class="mobile-nav-link">Projects</a>
+      <a href="#about" class="mobile-nav-link">About</a>
+      <a href="#skills" class="mobile-nav-link">Skills</a>
+      <a href="#education" class="mobile-nav-link">Education</a>
+      <a href="#contact" class="mobile-nav-link">Contact</a>
+      <div class="mobile-nav-actions">
+        <button type="button" class="btn btn-primary btn-sm" id="btn-resume-mobile">View &amp; Print Resume</button>
+      </div>
+    </div>
+  </header>
+
+  <main id="main-content">
+    <section class="hero" id="top">
+      <div class="container" id="hero-mount"></div>
+    </section>
+
+    <section class="section" id="projects">
+      <div class="container" id="projects-mount"></div>
+    </section>
+
+    <section class="section" id="about">
+      <div class="container" id="about-mount"></div>
+    </section>
+
+    <section class="section" id="skills">
+      <div class="container" id="skills-mount"></div>
+    </section>
+
+    <section class="section" id="education">
+      <div class="container" id="education-mount"></div>
+    </section>
+
+    <section class="section" id="contact">
+      <div class="container" id="contact-mount"></div>
+    </section>
+  </main>
+
+  <footer class="site-footer" id="footer-mount"></footer>
+
+  <!-- Project Notes & Interactive Preview Modal -->
+  <div class="modal-backdrop" id="project-modal" role="dialog" aria-modal="true" aria-labelledby="project-modal-title" hidden>
+    <div class="modal-panel modal-xl">
+      <div class="modal-header">
+        <div>
+          <p class="meta-line" id="project-modal-kind"></p>
+          <h2 id="project-modal-title" class="modal-title"></h2>
+        </div>
+        <button type="button" class="icon-btn" data-close-modal="project-modal" aria-label="Close">
+          <span class="icon-svg" data-icon="x"></span>
+        </button>
+      </div>
+      <div class="modal-tabs" role="tablist" aria-label="Project view">
+        <button type="button" class="modal-tab is-active" role="tab" aria-selected="true" data-modal-tab="overview">
+          Project Notes
+        </button>
+        <button type="button" class="modal-tab" role="tab" aria-selected="false" data-modal-tab="demo">
+          Try Preview
+        </button>
+      </div>
+      <div class="modal-body" id="project-modal-body"></div>
+    </div>
+  </div>
+
+  <!-- Printable Resume Modal -->
+  <div class="modal-backdrop" id="resume-modal" role="dialog" aria-modal="true" aria-labelledby="resume-modal-title" hidden>
+    <div class="modal-panel modal-lg">
+      <div class="modal-header">
+        <div>
+          <p class="meta-line">Printable CV</p>
+          <h2 id="resume-modal-title" class="modal-title">Resume</h2>
+        </div>
+        <div class="modal-header-actions">
+          <button type="button" class="btn btn-sm btn-primary" id="btn-print-resume">
+            <span class="icon-svg" data-icon="printer"></span>
+            <span>Print / PDF</span>
+          </button>
+          <button type="button" class="icon-btn" data-close-modal="resume-modal" aria-label="Close">
+            <span class="icon-svg" data-icon="x"></span>
+          </button>
+        </div>
+      </div>
+      <div class="modal-body resume-preview-scroll">
+        <article class="ats-resume-sheet" id="resume-preview-sheet"></article>
+      </div>
+    </div>
+  </div>
+
+  <!-- Quick Jump Menu (Ctrl/Cmd + K) -->
+  <div class="modal-backdrop cmd-backdrop" id="cmd-modal" role="dialog" aria-modal="true" aria-label="Quick menu" hidden>
+    <div class="cmd-panel">
+      <div class="cmd-input-row">
+        <span class="icon-svg" data-icon="search"></span>
+        <input
+          type="text"
+          id="cmd-input"
+          class="cmd-input"
+          placeholder="Jump to a section, project, skill, or action..."
+          autocomplete="off"
+        />
+        <kbd>Esc</kbd>
+      </div>
+      <ul class="cmd-list" id="cmd-list" role="listbox"></ul>
+    </div>
+  </div>
+
+  <div class="print-only" id="print-resume-mount" aria-hidden="true"></div>
+  <div class="toast-region" id="toast-region" aria-live="polite" aria-atomic="true"></div>
+
+  <script src="js/data.js"></script>
+  <script src="js/demos.js"></script>
+  <script src="js/app.js"></script>
+</body>
+</html>
