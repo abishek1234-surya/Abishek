@@ -139,10 +139,7 @@
           <a href="#projects" class="btn btn-primary btn-sm">See my projects</a>
           <button type="button" class="link-btn" id="hero-open-resume">View resume</button>
           <a href="${safeUrl(profile.linkedin)}" target="_blank" rel="noopener noreferrer" class="link-underline">LinkedIn ↗</a>
-<<<<<<< HEAD
           ${profile.github ? `<a href="${safeUrl(profile.github)}" target="_blank" rel="noopener noreferrer" class="link-underline">GitHub ↗</a>` : ""}
-=======
->>>>>>> 45b66d36e608eb739fb24baa0783d0e3b5a73b45
         </div>
       </div>
     `;
@@ -580,7 +577,6 @@
               </a>
             </span>
           </div>
-<<<<<<< HEAD
           ${
             profile.github
               ? `
@@ -595,8 +591,6 @@
           `
               : ""
           }
-=======
->>>>>>> 45b66d36e608eb739fb24baa0783d0e3b5a73b45
           <div class="contact-row">
             <span class="contact-row-label">Based in</span>
             <span class="contact-row-val">${esc(profile.location)} (IST)</span>
@@ -697,11 +691,7 @@
         <h2 class="ats-name">${esc(profile.fullName)}</h2>
         <div class="ats-contact">
           ${esc(profile.email)} &nbsp;|&nbsp; ${esc(profile.phone)} &nbsp;|&nbsp; ${esc(profile.location)}<br />
-<<<<<<< HEAD
           ${esc(profile.linkedin)}${profile.github ? ` &nbsp;|&nbsp; ${esc(profile.githubLabel || profile.github)}` : ""}
-=======
-          ${esc(profile.linkedin)}
->>>>>>> 45b66d36e608eb739fb24baa0783d0e3b5a73b45
         </div>
       </div>
 
